@@ -29,9 +29,7 @@ The exact package versions loaded are reported in their startup messages. No com
 4. Execute the reset separately, then evaluate the remaining input cells in their displayed order.
 5. Inspect the printed operators, source terms, and projected equations. Execution time depends on the system, especially at second order.
 
-The notebook has been verified by the author. This repository setup does not constitute an independent scientific audit or an automated reproduction of that verification.
-
-GitHub may display the notebook's source rather than its formatted mathematical contents. Open the `.nb` file in Mathematica to view the document as intended.
+The notebook has been verified by the author. GitHub may display the notebook's source rather than its formatted mathematical contents. Open the `.nb` file in Mathematica to view the document as intended.
 
 ## Python simulations
 
